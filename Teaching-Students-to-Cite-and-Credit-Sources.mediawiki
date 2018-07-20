@@ -68,6 +68,10 @@ I feel as if I am just bumbling around and saying things that everyone already k
 
 Little discussion of attribution and credits in what Writer/Designer refers to as "more overtly multimodal" texts. (p. 8)
 
+[http://tengrrl.github.io/KOACSI/Writer2Writer-usingimages.png Screenshot from In Conversation]
+
+
+
 === Identification of Gaps in Current Resources ===
 
 Guessing: Little to no support for how to provide attribution for sources used in heavily-multimodal composing. Privileging of linguistic text sources and text-focused systems of attribution.
