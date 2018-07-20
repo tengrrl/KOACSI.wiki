@@ -21,30 +21,39 @@ Students today are as likely to cite video games or YouTube videos in their acad
 
 Johndan Johnson-Eilola, [http://kairos.technorhetoric.net/3.1/binder2.html?coverweb/johndan.html Intellectual Property: Questions and Answers]
 
-== Current Methods == 
+''' "Make a prediction about future of ip/copyright/plagiarism" (an open-ended prognostication prompt) '''
+Content will become increasingly devalued, while the right to claim profit from moving information will become more important. (As in late capitalism, the greatest profits aren't extracted directly from capital, but from the *movement* of capital on and through various markets.) The ability to filter, abstract, and reconnect information in useful ways will also become more important than the ability to create information (a sort of meta-production/meta-information skill). Arguably, acadmics will be good at this sort of thing because much of what we do involves these very activities. But we tend to fall back on romantic views of the individual which reposition our work in the older economy.
+
+
+Doherty, Mick. [http://kairos.technorhetoric.net/3.1/coverweb/mick/stupid.htm It's the Interface, Stupid: The Kairos of Copyright and the Copyright of Kairos]
+
+* Who’s Gonna Know? Mick's fys error as a journalist
+* We Make It Up As We Go Along -- what we as teachers and students as writers frequently do
+* We Did Bad Stuff Too -- errors that our students make as well
+
+== Current Methods ==
 
 === Survey of Current Handbooks ===
 
 [https://bookshelf.vitalsource.com/#/ Vital Source Bookshelf]
 
-[https://www.pearson.com/us/higher-education/humanities---social-sciences/english/composition/first-year-composition/first-year-composition---handbook.html pearson's fyc handbooks]
+Faigley, Lester. [https://www.pearson.com/us/higher-education/product/Faigley-The-Writer-s-Handbook-6th-Edition/9780134571331.html The Writer's Handbook], 6th edition (Pearson, 2018).
 
+Fowler, H. Ramsey, Aaron, Jane E., and Greer, Michael. [https://www.pearson.com/us/higher-education/product/Fowler-Little-Brown-Handbook-The-14th-Edition/9780134759722.html The Little, Brown Handbook], 13th edition (Pearson, 2016).
 
-Faigley, Lester. [https://www.pearson.com/us/higher-education/product/Faigley-The-Writer-s-Handbook-6th-Edition/9780134571331.html The Writer's Handbook], 6th edition (Pearson, 2018)  
+Hacker, Diana, and Sommers, Nancy. [https://www.macmillanlearning.com/Catalog/product/writersreferencewith2016mlaupdate-eighthedition-hacker A Writer’s Reference with 2016 MLA Update], 8th edition (Bedford/St. Martin’s, 2016).
 
+Harris, Muriel, and Kunka, Jennifer L. [https://www.pearson.com/us/higher-education/product/Harris-Prentice-Hall-Reference-Guide-10th-Edition/9780134427867.html Prentice Hall Reference Guide], 10th edition (Pearson, 2018).
 
-==== Fowler, H. Ramsey, Aaron, Jane E., and Greer, Michael. [https://www.pearson.com/us/higher-education/product/Fowler-Little-Brown-Handbook-The-14th-Edition/9780134759722.html The Little, Brown Handbook] 13th edition (Pearson, 2016). ====
+Lunsford, Andrea A. [https://www.macmillanlearning.com/Catalog/product/stmartinshandbookwith2016mlaupdate-eighthedition-lunsford The St. Martin’s Handbook with 2016 MLA Update], 8th edition (Bedford/St. Martin’s, 2017).
 
+Palmquist, Mike, and Wallraff, Barbara. [https://www.macmillanlearning.com/Catalog/product/inconversation-firstedition-palmquist In Conversation: A Writer’s Guidebook], (Bedford/St. Martin’s, 2018).
 
+Wysocki, Anne Frances, and Lynch, Dennis A. [https://www.pearson.com/us/higher-education/product/Wysocki-The-Little-DK-Handbook-3rd-Edition/9780134775081.html The Little DK Handbook], 3rd edition, (Pearson, 2019).
 
-[http://www.macmillanlearning.com/Catalog/discipline/English/Composition/Handbooks bedford's handbooks]
+Wysocki, Anne Frances, and Lynch, Dennis A. [https://www.pearson.com/us/higher-education/program/Wysocki-DK-Handbook-MLA-Update-The-4th-Edition/PGM1636407.html The DK Handbook], 4th edition, (Pearson, 2018).
 
-
-[http://books.wwnorton.com/books/courselist.aspx?tid=4296226089&cid=4296226089&sortparam=Featured&browseid=az&currentpage=1&lastpage=4 norton's handbooks]
-
-
-[https://www.cengage.com/s/english# cengage]
-
+Ball, Cheryl E., Sheppard, Jennifer, and Arola, Kristin L. [https://www.macmillanlearning.com/Catalog/product/writerdesigner-secondedition-ball Writer/Designer] 2nd edition (Bedford/St. Martin's, 2018).
 
 Add ptw?
 
@@ -56,7 +65,7 @@ Add ptw?
 
 Guessing: Little to no support for how to provide attribution for sources used in heavily-multimodal composing. Privileging of linguistic text sources and text-focused systems of attribution.
 
-== Best Practices == 
+== Best Practices ==
 
 === Identification of Alternative Instructional Resources ===
 
@@ -116,7 +125,7 @@ Arola, K. L., Sheppard, J., & Ball, C. E. (2014). ''Writer/Designer: A Guide to 
 This student textbook includes complete details on designing citation and credit systems for multimodal projects.
 
 Creative Commons. (2014, March 5). ''Best practices for attribution''. Retrieved September 22, 2017, from [https://wiki.creativecommons.org/wiki/Best_practices_for_attribution https://wiki.creativecommons.org/wiki/Best_practices_for_attribution].
-This online resource walks through strategies for crediting images under various licenses. 
+This online resource walks through strategies for crediting images under various licenses.
 
 DeVoss, D. N. (2013). Intellectual Property in “College English”— and English Studies. ''College English'', 75(5), 534–547.
 :his article traces the ways that intellectual property has been discussed in the journal ''College English''.
@@ -132,4 +141,3 @@ This collection covers the ideas of documentation and plagiarism as they relate 
 
 Mages, W. K., & Garson, D. S. (2010). Get the cite right: Design and evaluation of a high-quality online citation tutorial. ''Library & Information Science Research'', 32(2), 138–146. [https://doi.org/10.1016/j.lisr.2009.10.004 https://doi.org/10.1016/j.lisr.2009.10.004]
 This article describes the development of a library guide to explain the need for citations. The primary purpose of the piece is to discuss the composing and revising strategies, but there are relevant details on student needs.
-
