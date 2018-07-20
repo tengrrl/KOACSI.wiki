@@ -68,8 +68,8 @@ I feel as if I am just bumbling around and saying things that everyone already k
 
 Little discussion of attribution and credits in what Writer/Designer refers to as "more overtly multimodal" texts. (p. 8)
 
-[http://tengrrl.github.io/KOACSI/Writer2Writer-usingimages.png Screenshot from In Conversation]
-
+[http://github.com/tengrrl/KOACSI/Writer2Writer-usingimages.png Screenshot from In Conversation]
+KOACSI/Writer2Writer-usingimages.png
 
 
 === Identification of Gaps in Current Resources ===
