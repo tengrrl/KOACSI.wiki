@@ -4,7 +4,7 @@ __TOC__
 [https://www.poetryfoundation.org/poems/44214/preludes-56d22338dc954 T.S. Eliot’s Preludes]
 [https://flic.kr/p/4APCCz smokestack image on flickr]
 
-<img src="https://tengrrl.github.io/KOACSI/300px-Smokestack.jpg" title="einstein&#x27;s cloudmaker" style="width: 200px;float: right;">
+[[FILE: 300px-Smokestack.jpg | thumb | right | einstein&#x27;s cloudmaker]]
 
 == Original proposal ==
 The webtext begins with a survey of how (or if) current writing handbooks cover citation and attribution for Creative Commons resources and a comparison to the way these handbooks cover citation and attribution of sources licensed under copyright alone. This research will focus on finding the gaps in the discussion of ownership, authorship, and copyright in student handbooks published in the U.S. and connecting these findings to common student misconceptions about intellectual property rights.
@@ -15,6 +15,9 @@ Based on the findings of this survey, the webtext will suggest strategies for te
 == Begin Here ==
 Students today are as likely to cite video games or YouTube videos in their academic writing as they are to quote novels or newspaper articles. The range of publications that writers may mention grows broader every day. Several years ago, there would have been no reason to talk about microblogging platforms like Twitter, photosharing sites like Instagram, or video sharing tools like Vine and Vimeo. Now, publication tools and forums like these are commonplace. Next year, perhaps even next month, there will be new ways of publishing and new kinds of texts that writers will encounter and want to cite—ways that we have no way of anticipating today.
 
+ we rely on in the writing classroom
+
+The requirements of multimodal projects have left these handbooks outmoded, if you will.
 
 == Introduction and Review of Articles from the 1998 Kairos Special Issue ==
 
@@ -37,26 +40,27 @@ Doherty, Mick. [http://kairos.technorhetoric.net/3.1/coverweb/mick/stupid.htm It
 
 [https://bookshelf.vitalsource.com/#/ Vital Source Bookshelf]
 
-Faigley, Lester. [https://www.pearson.com/us/higher-education/product/Faigley-The-Writer-s-Handbook-6th-Edition/9780134571331.html The Writer's Handbook], 6th edition (Pearson, 2018).
+Faigley, Lester. (2018). [https://www.pearson.com/us/higher-education/product/Faigley-The-Writer-s-Handbook-6th-Edition/9780134571331.html The Writer's Handbook], 6th edition. New York, NY: Pearson.
 
-Fowler, H. Ramsey, Aaron, Jane E., and Greer, Michael. [https://www.pearson.com/us/higher-education/product/Fowler-Little-Brown-Handbook-The-14th-Edition/9780134759722.html The Little, Brown Handbook], 13th edition (Pearson, 2016).
+Fowler, H. Ramsey, Aaron, Jane E., and Greer, Michael. (2016).  [https://www.pearson.com/us/higher-education/product/Fowler-Little-Brown-Handbook-The-14th-Edition/9780134759722.html The Little, Brown Handbook], 13th edition. Boston, MA: Pearson.
 
-Hacker, Diana, and Sommers, Nancy. [https://www.macmillanlearning.com/Catalog/product/writersreferencewith2016mlaupdate-eighthedition-hacker A Writer’s Reference with 2016 MLA Update], 8th edition (Bedford/St. Martin’s, 2016).
+Hacker, Diana, and Sommers, Nancy. (2016). [https://www.macmillanlearning.com/Catalog/product/writersreferencewith2016mlaupdate-eighthedition-hacker A Writer’s Reference with 2016 MLA Update], 8th edition. Boston, MA: Bedford/St. Martin’s.
 
-Harris, Muriel, and Kunka, Jennifer L. [https://www.pearson.com/us/higher-education/product/Harris-Prentice-Hall-Reference-Guide-10th-Edition/9780134427867.html Prentice Hall Reference Guide], 10th edition (Pearson, 2018).
+Harris, Muriel, and Kunka, Jennifer L. (2018). [https://www.pearson.com/us/higher-education/product/Harris-Prentice-Hall-Reference-Guide-10th-Edition/9780134427867.html Prentice Hall Reference Guide], 10th edition. New York, NY: Pearson.
 
-Lunsford, Andrea A. [https://www.macmillanlearning.com/Catalog/product/stmartinshandbookwith2016mlaupdate-eighthedition-lunsford The St. Martin’s Handbook with 2016 MLA Update], 8th edition (Bedford/St. Martin’s, 2017).
+Lunsford, Andrea A. (2017). [https://www.macmillanlearning.com/Catalog/product/stmartinshandbookwith2016mlaupdate-eighthedition-lunsford The St. Martin’s Handbook with 2016 MLA Update], 8th edition Boston, MA: Bedford/St. Martin’s.
 
-Palmquist, Mike, and Wallraff, Barbara. [https://www.macmillanlearning.com/Catalog/product/inconversation-firstedition-palmquist In Conversation: A Writer’s Guidebook], (Bedford/St. Martin’s, 2018).
+Palmquist, Mike, and Wallraff, Barbara. (2018). [https://www.macmillanlearning.com/Catalog/product/inconversation-firstedition-palmquist In Conversation: A Writer’s Guidebook]. Boston, MA: Bedford/St. Martin’s.
 
-Wysocki, Anne Frances, and Lynch, Dennis A. [https://www.pearson.com/us/higher-education/product/Wysocki-The-Little-DK-Handbook-3rd-Edition/9780134775081.html The Little DK Handbook], 3rd edition, (Pearson, 2019).
+Wysocki, Anne Frances, and Lynch, Dennis A. (2017). [https://www.pearson.com/us/higher-education/program/Wysocki-DK-Handbook-MLA-Update-The-4th-Edition/PGM1636407.html The DK Handbook], 4th edition.  Boston, MA: Pearson.
 
-Wysocki, Anne Frances, and Lynch, Dennis A. [https://www.pearson.com/us/higher-education/program/Wysocki-DK-Handbook-MLA-Update-The-4th-Edition/PGM1636407.html The DK Handbook], 4th edition, (Pearson, 2018).
-
-Ball, Cheryl E., Sheppard, Jennifer, and Arola, Kristin L. [https://www.macmillanlearning.com/Catalog/product/writerdesigner-secondedition-ball Writer/Designer] 2nd edition (Bedford/St. Martin's, 2018).
+Ball, Cheryl E., Sheppard, Jennifer, and Arola, Kristin L. (2018). [https://www.macmillanlearning.com/Catalog/product/writerdesigner-secondedition-ball Writer/Designer], 2nd edition. Boston, MA: Bedford/St. Martin's.
 
 Add ptw?
 Check purdue owl as well
+
+and kairos style guides
+
 
 ==== Documentation and Citation ====
 Most of the handbooks adopted for first-year writing courses focus on the customary curricula of essays and reports written in various genres—from description and narrative to persuasion and argument.  Documented research projects comprise a strong portion of these texts, as they demonstrate how to evaluate potential sources, integrate found materials into drafts, and cite sources used in these documents.
